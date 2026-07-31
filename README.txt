@@ -1,0 +1,1 @@
+Replace images/profile.png with your photo and expand the site.
